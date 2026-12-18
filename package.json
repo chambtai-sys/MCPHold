@@ -1,0 +1,19 @@
+{
+  "name": "mcphold",
+  "version": "0.1.0",
+  "description": "MCPHold — an MCP server that holds your API keys, tasks and notes in an encrypted vault. Local (stdio) and remote (HTTP) versions.",
+  "license": "MIT",
+  "author": "Perseu",
+  "homepage": "https://github.com/chambtai-sys/MCPHold",
+  "repository": { "type": "git", "url": "https://github.com/chambtai-sys/MCPHold.git" },
+  "bin": { "mcphold": "bin/mcphold.js" },
+  "main": "src/mcp.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "check": "node --check bin/mcphold.js && node --check src/vault.js && node --check src/tools.js && node --check src/mcp.js && node --check src/local.js && node --check src/remote.js",
+    "start": "node bin/mcphold.js serve",
+    "serve:remote": "node bin/mcphold.js serve --remote"
+  },
+  "keywords": ["mcp", "model-context-protocol", "vault", "secrets", "api-keys", "tasks"]
+}

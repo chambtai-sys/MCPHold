@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mcphold": {
+      "command": "node",
+      "args": ["/path/to/MCPHold/bin/mcphold.js", "serve"],
+      "env": {
+        "MCPHOLD_PASSPHRASE": "replace-with-your-master-passphrase",
+        "MCPHOLD_HOME": "/path/to/your/.mcphold"
+      }
+    }
+  }
+}

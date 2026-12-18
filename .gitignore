@@ -1,0 +1,8 @@
+node_modules/
+.mcphold/
+vault.json
+*.vault.json
+.env
+.env.*
+!.env.example
+*.log
