@@ -10,6 +10,12 @@ exposed as MCP tools, locally over stdio or remotely over HTTP.
 
 Zero runtime dependencies. Node.js ≥ 18. Plain JavaScript.
 
+## Trailer
+
+[![Watch the trailer](docs/trailer-poster.jpg)](docs/trailer.mp4)
+
+*Click the poster to watch — 36 seconds — hold this.*
+
 ## Local vs remote
 
 | | Local | Remote |
